@@ -1,0 +1,41 @@
+.body
+{background-color: coral;}
+.div
+{ width: 300px;
+    height: auto;
+    margin: 50px;
+ background-color: aliceblue; 
+ border-radius: 20px;
+ padding: 50px;
+        
+box-shadow: -15px -15px 5px  rgb(248, 158, 126)
+
+}
+   
+.text
+{
+    margin: 0;
+    font-size: 28px;
+font-family: Arial, sans-serif;
+font-weight: bold;
+text-align: left;
+line-height: 0;
+color: #1A1A2E;
+}
+.line
+{
+    width: 100%;
+    height: 4px;
+    background-color: coral;
+    color: coral;}
+.btn 
+{
+    display: block;
+    width: 120px;
+    margin: 40px auto 0;
+    padding: 12px 0;
+    border: 0;
+    background-color: coral;
+    color: white; 
+}
+    }
